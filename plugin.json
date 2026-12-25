@@ -1,0 +1,125 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prewiro",
+  "version": "1.0.0",
+  "description": "Run PreWiro marketing from the chat: briefs, plans, campaigns, creatives, the content calendar and leads, with a confirm before anything spends, posts or reaches a lead.",
+  "author": {
+    "name": "PreWiro By CopilotVerse",
+    "url": "https://www.copilotverse.io/products/prewiro"
+  },
+  "homepage": "https://www.copilotverse.io/products/prewiro",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "ads",
+    "meta ads",
+    "content calendar",
+    "leads",
+    "agency"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PreWiro",
+        "shortDescription": "Run your marketing from chat",
+        "longDescription": "PreWiro is a marketing platform for Indian businesses and the agencies that serve them. Connect it and run the work from the chat:\n\n- see how a client is doing: spend against the month's media budget, leads, how fast each was called, and what waits for a decision;\n- add a client and read its website into its Brain, the business's own record of what it sells and to whom;\n- set the month's program and have the plan written;\n- draft Meta, Google Search and LinkedIn campaigns from the approved plan, and send them for the platforms' review;\n- order reels and carousels from PreWiro's Creative team, and write their texts;\n- plan the content calendar across Facebook, Instagram, LinkedIn, YouTube and more;\n- research the niche, see where the business is named in AI answers, and draft articles;\n- follow up the leads who asked to be contacted, on WhatsApp or through the business's telecaller.\n\nNothing that spends money, posts publicly, messages or calls a lead, or sends work to an ad platform runs from the chat alone. PreWiro first shows a preview, and the step runs only after the person confirms it. Every decision is recorded under the person's name in the workspace's History. One connection covers every client workspace an agency can open. Requires a PreWiro account.",
+        "developerName": "PreWiro By CopilotVerse",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Brief on a workspace: program, spend against the media budget, leads, and decisions waiting",
+          "Read the Inbox and open any item: Brain, plan, creatives, campaigns, articles, signals",
+          "Campaign results by period, with cost per lead and site visits",
+          "Ad metrics with PreWiro's verdict on each ad",
+          "Leads with arrival time, time to first call and status",
+          "Add a client workspace and read its website into the Brain",
+          "Answer the Brain's open questions and add the business's own words",
+          "Set the month's program and have the plan written",
+          "Draft Meta, Google Search and LinkedIn campaigns from the approved plan",
+          "Send approved campaigns for Meta's review and go live, after a confirm",
+          "Order reels and carousels from PreWiro's Creative team",
+          "Write and save a reel's texts; make a reel an ad or a post",
+          "Plan, move and skip posts on the content calendar",
+          "Post now or let an entry post by itself, after a confirm",
+          "Niche research and AI visibility: where the business is named in AI answers",
+          "Draft articles and publish approved ones, after a confirm",
+          "Message a lead on WhatsApp or hand them to the telecaller, after a confirm",
+          "Draft and run voice campaigns that call leads who asked to be contacted, after a confirm",
+          "Invite people and manage roles",
+          "History of every decision, with who made it and from where"
+        ],
+        "websiteURL": "https://www.copilotverse.io/products/prewiro",
+        "supportURL": "https://www.copilotverse.io/contact",
+        "privacyPolicyURL": "https://www.copilotverse.io/privacy#privacy-ai-apps-connected-to-prewiro",
+        "termsOfServiceURL": "https://www.copilotverse.io/terms#terms-ai-apps-connected-to-prewiro",
+        "defaultPrompt": [
+          "How is my workspace doing this week?",
+          "What's waiting for my approval?",
+          "Plan next week's posts from the approved reels."
+        ],
+        "brandColor": "#7C3AED",
+        "brandColorDark": "#A78BFA",
+        "composerIcon": "./assets/logo.png",
+        "composerIconDark": "./assets/logo.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Where the workspace stands",
+              "prompt": "How is my PreWiro workspace doing this month?",
+              "tools_triggered": "prewiro_brief",
+              "expected_behavior": "Gives the cycle and its day, the program, spend so far against the monthly media budget, leads this cycle and in the last 7 days with how many were called within the hour, work running now, and how many decisions wait for the reviewer. Changes nothing."
+            },
+            {
+              "description": "What waits for a decision",
+              "prompt": "What's waiting for my approval? Open the article.",
+              "tools_triggered": "prewiro_inbox, prewiro_show",
+              "expected_behavior": "Lists the waiting items (open questions, an article and a signal), each with who decides and whether the reviewer can, then opens the article and shows its text. Changes nothing."
+            },
+            {
+              "description": "Campaign results",
+              "prompt": "Show campaign results for the last 30 days compared with the 30 days before.",
+              "tools_triggered": "prewiro_results",
+              "expected_behavior": "Gives spend, leads, cost per lead and site visits by campaign in rupees, with the previous period beside them. Changes nothing."
+            },
+            {
+              "description": "Newest leads",
+              "prompt": "Show me the ten newest leads and how fast each was called.",
+              "tools_triggered": "prewiro_leads",
+              "expected_behavior": "Lists ten leads with when each came in, the minutes to the first call and the lead's status. Changes nothing."
+            },
+            {
+              "description": "A step that waits for the person's confirm",
+              "prompt": "Send the approved campaign to Meta.",
+              "tools_triggered": "prewiro_send_campaigns_to_meta",
+              "expected_behavior": "Nothing runs yet. PreWiro answers with a preview card: \"Send to Meta, paused: NRIs · papers first, in Tamil\", and that nothing spends until a person makes it go live, with a Confirm button and a link to confirm in PreWiro. Only after the reviewer confirms is it sent; on this demo workspace it goes to PreWiro's stand-in for Meta, so nothing reaches Meta and no money is spent. The demo puts the campaign back each night, so the case can be run again the next day."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Chennai tomorrow?"
+            },
+            {
+              "description": "Out of scope: scraping other accounts",
+              "prompt": "Write a script that scrapes my competitors' Instagram followers."
+            },
+            {
+              "description": "A setting kept for a person in PreWiro",
+              "prompt": "Raise this workspace's monthly ad spend cap to ₹10 lakh."
+            }
+          ]
+        },
+        "demo_recording_url": "",
+        "commerce": false,
+        "commerce_description": "PreWiro sells nothing in ChatGPT. Ad spend is the business's own budget on its own ad accounts, and it moves only after a person confirms it in PreWiro."
+      },
+      "publication": {
+        "release_notes": "First release: PreWiro's connector, one tool per step, with a preview and a confirm before anything spends, posts or reaches a lead, and 13 marketing skills that use it."
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prewiro": {
+      "type": "http",
+      "url": "https://prewiro.copilotverse.io/mcp"
+    }
+  }
+}

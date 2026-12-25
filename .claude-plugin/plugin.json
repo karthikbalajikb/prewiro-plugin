@@ -1,0 +1,24 @@
+{
+  "name": "prewiro",
+  "displayName": "PreWiro",
+  "version": "1.0.0",
+  "description": "Run PreWiro marketing from Claude: briefs, plans, campaigns, creatives, the content calendar and leads. Anything that spends, posts or reaches a lead waits for the person's confirm in PreWiro.",
+  "author": {
+    "name": "PreWiro By CopilotVerse",
+    "url": "https://www.copilotverse.io/products/prewiro"
+  },
+  "homepage": "https://www.copilotverse.io/products/prewiro",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "ads",
+    "content calendar",
+    "leads",
+    "agency"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.copilotverse.io/products/prewiro/connect",
+  "supportUrl": "https://www.copilotverse.io/contact",
+  "privacyPolicyUrl": "https://www.copilotverse.io/privacy#privacy-ai-apps-connected-to-prewiro",
+  "termsOfServiceUrl": "https://www.copilotverse.io/terms#terms-ai-apps-connected-to-prewiro"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "prewiro",
+  "owner": {
+    "name": "PreWiro By CopilotVerse"
+  },
+  "metadata": {
+    "description": "PreWiro's plugin for Claude: the PreWiro connector and 13 marketing skills that use it."
+  },
+  "plugins": [
+    {
+      "name": "prewiro",
+      "source": "./",
+      "description": "Run PreWiro marketing from Claude: briefs, plans, campaigns, creatives, the content calendar and leads, with a confirm before anything spends, posts or reaches a lead."
+    }
+  ]
+}
