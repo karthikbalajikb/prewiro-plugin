@@ -1,6 +1,6 @@
 ---
 name: plan-the-week
-description: Plan a week of organic posts in PreWiro: the content plan, approved reels and carousels on the calendar for Facebook, Instagram, LinkedIn, YouTube and more, and a check of each post before it goes out. Use when someone wants to plan, schedule, move or check posts.
+description: "Plan a week of organic posts in PreWiro: the content plan, approved reels and carousels on the calendar for Facebook, Instagram, LinkedIn, YouTube and more, and a check of each post before it goes out. Use when someone wants to plan, schedule, move or check posts."
 ---
 
 # Plan the week's posts

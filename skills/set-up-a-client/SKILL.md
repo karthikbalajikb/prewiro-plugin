@@ -1,6 +1,6 @@
 ---
 name: set-up-a-client
-description: Set up a new client in PreWiro, the marketing space for one business. Use when an agency wants to add a client, start a workspace from a website, bring in the brand, or invite the client's people.
+description: "Set up a new client in PreWiro, the marketing space for one business. Use when an agency wants to add a client, start a workspace from a website, bring in the brand, or invite the client's people."
 ---
 
 # Set up a client

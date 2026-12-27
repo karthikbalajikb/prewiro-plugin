@@ -1,6 +1,6 @@
 ---
 name: build-ad-campaigns
-description: Build ad campaigns in PreWiro from an approved plan: Meta, Google Search and LinkedIn drafts, the budget split, client approval, sending for the platforms' review and going live. Use when someone wants to create, launch or fix campaigns.
+description: "Build ad campaigns in PreWiro from an approved plan: Meta, Google Search and LinkedIn drafts, the budget split, client approval, sending for the platforms' review and going live. Use when someone wants to create, launch or fix campaigns."
 ---
 
 # Build ad campaigns

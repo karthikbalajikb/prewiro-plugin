@@ -1,6 +1,6 @@
 ---
 name: marketing-context
-description: Read and complete the business's marketing context in PreWiro, its Brain. Use when someone asks who the business sells to, what it offers, how it should sound, or when PreWiro has open questions about the business.
+description: "Read and complete the business's marketing context in PreWiro, its Brain. Use when someone asks who the business sells to, what it offers, how it should sound, or when PreWiro has open questions about the business."
 ---
 
 # The business's marketing context (the Brain)

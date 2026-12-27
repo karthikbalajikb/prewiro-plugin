@@ -1,6 +1,6 @@
 ---
 name: draft-marketing-brief
-description: Draft a marketing brief in PreWiro: the month's program (goal, budget, dates, channels) and the plan PreWiro writes from it. Use when someone wants a campaign brief, a monthly plan, a launch plan or a new goal.
+description: "Draft a marketing brief in PreWiro: the month's program (goal, budget, dates, channels) and the plan PreWiro writes from it. Use when someone wants a campaign brief, a monthly plan, a launch plan or a new goal."
 ---
 
 # Draft a marketing brief
@@ -18,4 +18,4 @@ to paid media, the dates and the channels) and the **plan** written from it with
 5. The plan goes to the agency's reviewer and the client's approver. Approving is `prewiro_decide`, only by someone
    whose role allows it.
 
-After approval, `build-ad-campaigns` drafts the campaigns and `make-ad-creatives` orders what they need.
+After approval, `build-ad-campaigns` drafts the campaigns and `add-creatives` brings in the finished reels and slides they need.

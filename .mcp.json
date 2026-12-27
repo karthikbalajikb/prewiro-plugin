@@ -2,7 +2,7 @@
   "mcpServers": {
     "prewiro": {
       "type": "http",
-      "url": "https://prewiro.copilotverse.io/mcp"
+      "url": "https://prewiro.copilotverse.io/mcp/directory"
     }
   }
 }

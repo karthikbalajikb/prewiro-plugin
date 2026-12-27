@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: Review a week of marketing in PreWiro and say what to change: spend against budget, leads and cost per lead, ad verdicts, post results and speed to lead. Use for a weekly review, a performance summary or "what should we change?".
+description: "Review a week of marketing in PreWiro and say what to change: spend against budget, leads and cost per lead, ad verdicts, post results and speed to lead. Use for a weekly review, a performance summary or \"what should we change?\"."
 ---
 
 # Weekly review

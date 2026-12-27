@@ -1,12 +1,12 @@
 ---
 name: get-started
-description: Start with PreWiro. Use when someone first connects PreWiro, asks what it can do, or asks where their marketing stands. Shows who they are in PreWiro, which client workspaces they can open, where each is in the loop and what waits for them.
+description: "Start with PreWiro. Use when someone first connects PreWiro, asks what it can do, or asks where their marketing stands. Shows who they are in PreWiro, which client workspaces they can open, where each is in the loop and what waits for them."
 ---
 
 # Get started with PreWiro
 
 PreWiro runs a business's marketing as a loop: the **Brain** (what the business sells and to whom), the **plan**,
-**creatives**, **campaigns** and posts, **leads** and calls, then **findings** that feed the next cycle. People work in
+**creatives**, **campaigns** and posts, **leads**, then **findings** that feed the next cycle. People work in
 one or more client workspaces; an agency often has many.
 
 1. Call `prewiro_help`. It says who this person is in PreWiro, their role, what they can do here and where the
@@ -21,7 +21,7 @@ one or more client workspaces; an agency often has many.
 
 ## How PreWiro keeps the person in charge
 
-Anything that spends money, posts publicly, messages or calls a lead, or sends work to an ad platform does not run
+Anything that spends money, posts publicly, messages a lead, or sends work to an ad platform does not run
 from the chat. The tool returns a preview card. Show it, and say the person confirms it on the card or in PreWiro.
 Never say such a step is done until a later tool result says so. Every decision is recorded under the person's name
 in History (`prewiro_history`).

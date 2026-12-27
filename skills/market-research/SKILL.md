@@ -1,6 +1,6 @@
 ---
 name: market-research
-description: Research a business's market with PreWiro: the niche, what buyers ask, where the business is named in AI answers, and the Reddit threads worth replying to. Use for market research, competitor or audience questions, AI search visibility or community threads.
+description: "Research a business's market with PreWiro: the niche, what buyers ask, where the business is named in AI answers, and the Reddit threads worth replying to. Use for market research, competitor or audience questions, AI search visibility or community threads."
 ---
 
 # Market research

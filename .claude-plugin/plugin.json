@@ -2,12 +2,13 @@
   "name": "prewiro",
   "displayName": "PreWiro",
   "version": "1.0.0",
-  "description": "Run PreWiro marketing from Claude: briefs, plans, campaigns, creatives, the content calendar and leads. Anything that spends, posts or reaches a lead waits for the person's confirm in PreWiro.",
+  "description": "Run PreWiro marketing from Claude: briefs, plans, campaigns, approvals, the content calendar and leads. Anything that spends, posts or reaches a lead waits for the person's confirm.",
   "author": {
     "name": "PreWiro By CopilotVerse",
     "url": "https://www.copilotverse.io/products/prewiro"
   },
   "homepage": "https://www.copilotverse.io/products/prewiro",
+  "repository": "https://github.com/karthikbalajikb/prewiro-plugin",
   "license": "MIT",
   "keywords": [
     "marketing",
@@ -16,8 +17,8 @@
     "leads",
     "agency"
   ],
-  "icon": "./assets/logo.png",
-  "documentationUrl": "https://www.copilotverse.io/products/prewiro/connect",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.copilotverse.io/products/prewiro/connect/claude",
   "supportUrl": "https://www.copilotverse.io/contact",
   "privacyPolicyUrl": "https://www.copilotverse.io/privacy#privacy-ai-apps-connected-to-prewiro",
   "termsOfServiceUrl": "https://www.copilotverse.io/terms#terms-ai-apps-connected-to-prewiro"

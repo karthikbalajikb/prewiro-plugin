@@ -1,6 +1,6 @@
 ---
 name: update-references
-description: Keep a business's marketing references current in PreWiro. Use when someone shares a new brochure, price list, offer, testimonial, competitor move or market change, or wants to save an idea for later content.
+description: "Keep a business's marketing references current in PreWiro. Use when someone shares a new brochure, price list, offer, testimonial, competitor move or market change, or wants to save an idea for later content."
 ---
 
 # Update the marketing references

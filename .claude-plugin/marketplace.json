@@ -10,7 +10,7 @@
     {
       "name": "prewiro",
       "source": "./",
-      "description": "Run PreWiro marketing from Claude: briefs, plans, campaigns, creatives, the content calendar and leads, with a confirm before anything spends, posts or reaches a lead."
+      "description": "Run PreWiro marketing from Claude: briefs, plans, campaigns, approvals, the content calendar and leads, with a confirm before anything spends, posts or reaches a lead."
     }
   ]
 }
